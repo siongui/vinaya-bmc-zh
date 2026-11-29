@@ -1538,10 +1538,38 @@
 
           —  `《小品》.五.16.2`_
 
+   * - “A kusa-grass garment… a bark-fiber garment… a garment of bark pieces… a human hair blanket… a horse tail-hair blanket… owls’ wings… black antelope hide, (each of which is) a sectarian uniform, should not be worn. Whoever should wear one: a grave offense.”
+
+       .. container:: is-italic has-text-right
+
+          —  `Mv.VIII.28.2`_
+
+     - 「茅草衣…樹皮纖維衣…樹皮碎片衣…人毛毯…馬尾毛毯、貓頭鷹翅膀、黑羚羊皮，（每一種皆為）外道裝束，不應穿著。若穿著者：重罪（《偷蘭遮》）。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《大品》.八.28.2`_
+
+   * - “A garment made of swallow-wort stalks… of makaci fibers (§) should not be worn. Whoever should wear one: an offense of wrong doing.”
+
+       .. container:: is-italic has-text-right
+
+          —  `Mv.VIII.28.3`_
+
+     - 「不得穿著由\ `牛角瓜`_\ 莖桿……及摩迦支纖維（§）所製成的衣物。若穿著者：《惡作》（《突吉羅》）罪。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《大品》.八.28.3`_
+
 .. _Mv.VIII.28.1: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts28_1
 .. _《大品》.八.28.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0395a02
 .. _Cv.V.16.2: https://www.dhammatalks.org/vinaya/bmc/Section0047.html#Cv.V.16.2
 .. _《小品》.五.16.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0165a01
+.. _Mv.VIII.28.2: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts28_2
+.. _《大品》.八.28.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0395a08
+.. _Mv.VIII.28.3: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts28_3
+.. _《大品》.八.28.3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0396a01
 
 (未完待續)
 
