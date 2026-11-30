@@ -1562,6 +1562,30 @@
 
           —  `《大品》.八.28.3`_
 
+   * - “Robes that are entirely blue (or green) should not be worn. Robes that are entirely yellow… entirely blood-red… entirely crimson… entirely black… entirely orange… entirely beige (§) should not be worn. Robes with uncut borders… long borders… floral borders… snakes’ hood borders should not be worn. Jackets/corsets, tirīta-tree garments… turbans should not be worn. Whoever should wear one: an offense of wrong doing.”
+
+       .. container:: is-italic has-text-right
+
+          —  `Mv.VIII.29`_
+
+     - 「不應穿著全藍（或綠）色的袈裟。全黃色……全血紅色……全深紅色……全黑色……全橙色……全米色（§）的袈裟，不應穿著。邊緣未經剪裁的袈裟、邊緣過長的袈裟、帶有邊的袈裟，以及帶有蛇頸部皮褶邊的袈裟，不應穿著。夾克/緊身衣、tirīta 樹的服裝…頭巾，不應穿著。若穿著者：《惡作》（《突吉羅》）罪。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《大品》.八.29`_
+
+   * - “Woolen cloth with the fleece on the outside should not be worn. Whoever should wear it: an offense of wrong doing.”
+
+       .. container:: is-italic has-text-right
+
+          —  Cv.V.4
+
+     - 「不應穿著毛面朝外的毛織衣物。若穿著者：《惡作》（《突吉羅》）罪。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.4`_
+
 .. _Mv.VIII.28.1: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts28_1
 .. _《大品》.八.28.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0395a02
 .. _Cv.V.16.2: https://www.dhammatalks.org/vinaya/bmc/Section0047.html#Cv.V.16.2
@@ -1570,6 +1594,9 @@
 .. _《大品》.八.28.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0395a08
 .. _Mv.VIII.28.3: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts28_3
 .. _《大品》.八.28.3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0396a01
+.. _Mv.VIII.29: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts29
+.. _《大品》.八.29: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0396a06
+.. _《小品》.五.4: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0147a08
 
 (未完待續)
 
