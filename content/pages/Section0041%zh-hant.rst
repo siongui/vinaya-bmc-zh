@@ -1586,6 +1586,30 @@
 
           —  `《小品》.五.4`_
 
+   * - “Householders’ lower garments (ways of wearing lower cloth)—the ‘elephant’s trunk,’ the ‘fish’s tail,’ the four corners hanging down, the palmyra-leaf fan arrangement, the 100 pleats arrangement—are not to be worn. Whoever should wear them: an offense of wrong doing”…. “Householders’ upper garments are not to be worn. Whoever should wear them: an offense of wrong doing.”
+
+       .. container:: is-italic has-text-right
+
+          —  Cv.V.29.4
+
+     - 「在家人的下衣（下衣的穿法）——『象鼻式』、『魚尾式』、四角下垂式、貝葉扇式、百褶式——不得穿著。若穿著者：《惡作》（《突吉羅》）罪」……「不得穿著在家人的上衣。若穿著者：《惡作》（《突吉羅》）罪。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.29.4`_
+
+   * - “A loincloth is not to be worn. Whoever should wear one: an offense of wrong doing.”
+
+       .. container:: is-italic has-text-right
+
+          —  Cv.V.29.5
+
+     - 「不得穿著腰布。若穿著者：《惡作》（《突吉羅》）罪。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.29.5`_
+
 .. _Mv.VIII.28.1: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts28_1
 .. _《大品》.八.28.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0395a02
 .. _Cv.V.16.2: https://www.dhammatalks.org/vinaya/bmc/Section0047.html#Cv.V.16.2
@@ -1597,6 +1621,8 @@
 .. _Mv.VIII.29: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts29
 .. _《大品》.八.29: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0396a06
 .. _《小品》.五.4: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0147a08
+.. _《小品》.五.29.4: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0183a14
+.. _《小品》.五.29.5: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0184a05
 
 (未完待續)
 
