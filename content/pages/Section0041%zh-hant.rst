@@ -1610,6 +1610,46 @@
 
           —  `《小品》.五.29.5`_
 
+   * - “One should not sit with the outer robe tied as a strap to hold up the knees (§). Whoever should do so: an offense of wrong doing”…. “I allow a knee strap (§) for one who is ill.”
+
+       .. container:: is-italic has-text-right
+
+          —  Cv.V.28.2
+
+     - 「不應將外衣\ :small:`[僧伽梨]`\ 繫成帶子，用來支撐膝蓋（§）而坐。若這麼做者：《惡作》（《突吉羅》）罪」……。「我允許有病者使用膝帶（§）。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.28.2`_
+
+   * - “One should not enter a village with just an upper and lower robe. Whoever does so: an offense of wrong doing.”
+
+       .. container:: is-italic has-text-right
+
+          —  `Mv.VIII.23.1`_
+
+     - 「不應僅著上衣\ :small:`[鬱多羅僧]`\ 與下衣\ :small:`[安陀會]`\ 進入村落。若如此做者：《惡作》（《突吉羅》）罪。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《大品》.八.23.1`_
+
+   * - “There are these five reasons for putting aside the outer robe… upper robe… lower robe: One is ill, there is sign of rain, one is crossing a river, the dwelling is protected with a latch, or the kaṭhina has been spread. These are the five reasons for putting aside the outer robe… upper robe… lower robe.
+
+       “There are these five reasons for putting aside the rains-bathing cloth: One is ill, one is going outside the territory, one is crossing a river, the dwelling is protected with a latch, the rains-bathing cloth is not made or is unfinished. These are the five reasons for putting aside the rains-bathing cloth.”
+
+       .. container:: is-italic has-text-right
+
+          —  `Mv.VIII.23.3`_
+
+     - 「有這五種理由，可以擱置外衣……上衣……下衣：有病、有下雨的徵兆、渡河、住處設有門閂防護，或是功德衣已鋪展。這就是擱置外衣……上衣……下衣的五種理由。
+
+       「擱置雨浴衣有五種理由：有病，前往界外，渡河，住處設有門閂防護，雨浴衣尚未製作或尚未完成。這就是擱置雨浴衣的五種理由。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《大品》.八.23.3`_
+
 .. _Mv.VIII.28.1: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts28_1
 .. _《大品》.八.28.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0395a02
 .. _Cv.V.16.2: https://www.dhammatalks.org/vinaya/bmc/Section0047.html#Cv.V.16.2
@@ -1623,6 +1663,11 @@
 .. _《小品》.五.4: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0147a08
 .. _《小品》.五.29.4: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0183a14
 .. _《小品》.五.29.5: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0184a05
+.. _《小品》.五.28.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0181a12
+.. _Mv.VIII.23.1: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts23_1
+.. _《大品》.八.23.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0386a08
+.. _Mv.VIII.23.3: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts23_3
+.. _《大品》.八.23.3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0387a03
 
 (未完待續)
 
