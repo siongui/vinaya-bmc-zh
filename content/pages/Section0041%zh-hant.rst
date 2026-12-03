@@ -1650,6 +1650,30 @@
 
           —  `《大品》.八.23.3`_
 
+   * - “A village is not to be entered by one not wearing a waistband. I allow a waistband.”
+
+       .. container:: is-italic has-text-right
+
+          — Cv.V.29.1
+
+     - 「未繫腰帶者，不得進入村莊。我允許腰帶。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.29.1`_
+
+   * - “One should not wear fancy waistbands—those with many strands, those like a water-snake head, those braided like tambourine frames, those like chains. Whoever should wear one: an offense of wrong doing. I allow two kinds of waistbands: cloth strips and ‘pig entrails.’…. The border wore out. “I allow (that the border) be braided like a tambourine frame or like a chain”…. The ends wore out. “I allow that they be sewn back and knotted in a loop”…. The loops wore out. “I allow a belt fastener”…. “One should not use fancy belt fasteners. Whoever should use one: an offense of wrong doing. I allow that they be made of bone, ivory, horn, reed, bamboo, wood, lac (resin), fruit (e.g., coconut shell), copper (metal), conch-shell, or thread.”
+
+       .. container:: is-italic has-text-right
+
+          — Cv.V.29.2
+
+     - 「不應佩戴花俏的腰帶——多股編織的、形似水蛇頭的、編織成如手鼓框狀的，或是鏈條狀的。若佩戴者：《惡作》（《突吉羅》）罪。我允許使用兩種腰帶：布條式與『豬內臟』式……。邊緣磨損。「我允許將其（邊緣）編織成手鼓框狀或鏈條狀」……。末端磨損。「我允許將其（末端）向回縫合並打成環結」……。環結磨損。「我允許使用腰帶扣」……。「不應使用花俏的腰帶扣。若使用者：《惡作》（《突吉羅》）罪。我允許使用骨、象牙、角、蘆葦、竹、木、漆（樹脂）、果實（如椰子殼）、銅（金屬）、海螺殼或線繩等材質製作。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.29.2`_
+
 .. _Mv.VIII.28.1: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts28_1
 .. _《大品》.八.28.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0395a02
 .. _Cv.V.16.2: https://www.dhammatalks.org/vinaya/bmc/Section0047.html#Cv.V.16.2
@@ -1668,8 +1692,8 @@
 .. _《大品》.八.23.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0386a08
 .. _Mv.VIII.23.3: https://www.dhammatalks.org/vinaya/Mv/MvVIII.html#pts23_3
 .. _《大品》.八.23.3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_008/#0387a03
-
-(未完待續)
+.. _《小品》.五.29.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0182a05
+.. _《小品》.五.29.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0182a08
 
 .. _robe-diagram:
 
