@@ -1093,13 +1093,13 @@
      - `\　　　戒條 <{filename}Section0041%zh-hant.rst#sigil_toc_id_72>`__
 
    * - `\　　Alms Bowls & Other Accessories <https://www.dhammatalks.org/vinaya/bmc/Section0042.html>`__
-     - 　　缽及其他附屬物
+     - `\　　缽及其他附屬物 <{filename}Section0042%zh-hant.rst>`__
 
    * - `\　　　Discussions <https://www.dhammatalks.org/vinaya/bmc/Section0042.html#sigil_toc_id_73>`__
-     - 　　　討論
+     - `\　　　討論 <{filename}Section0042%zh-hant.rst#sigil_toc_id_73>`__
 
    * - `\　　　　Alms bowls <https://www.dhammatalks.org/vinaya/bmc/Section0042.html#sigil_toc_id_74>`__
-     - 　　　　缽
+     - `\　　　　缽 <{filename}Section0042%zh-hant.rst#sigil_toc_id_74>`__
 
    * - `\　　　　Footwear <https://www.dhammatalks.org/vinaya/bmc/Section0042.html#sigil_toc_id_75>`__
      - 　　　　鞋類

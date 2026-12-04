@@ -1,5 +1,5 @@
 衣資具
-========
+======
 
 :tags: 衣資具, Cloth Requisites
 :summary: 衣資具
