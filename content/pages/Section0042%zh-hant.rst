@@ -57,7 +57,13 @@
 
      - 「缽」是將受具足戒者在獲准加入僧團成為比丘之前，必須具備的另一項資具（\ `《大品》.一.70.1`_\ ）。陶製或鐵製的缽被允許，但禁止由以下材質製成或包含這些材質的缽：金、銀、寶石、青金石、水晶、青銅、玻璃、錫、鉛或銅。《義註》根據這些禁令進一步推斷指出，任何金製的盛器甚至連觸碰都不應觸碰；至於由其他材質製成的盛器，雖然不能作為個人私有財產，但若屬於僧團公物，或是仍屬在家居士所有，則可以使用。《義註》亦說明，禁令中提到的「\ *銅*\ 」一詞涵蓋了銅合金；不過，由銅合金製成的其他盛器則是可以使用的（顯然甚至作為個人財產）。現今，不鏽鋼缽是被允許的，因為其被歸類於「鐵」的範疇；然而，鋁製缽則不被允許，因為鋁的性質與錫類似，質地較為脆弱。在緬甸，漆缽被歸類為「陶」缽，但在其他上座部佛教國家則非如此。
 
+   * - The Commentary to `Pr 2`_ insists that the bowl not be painted or incised with writing or other decorations, or polished to the point of being “glossy like a gem.” If it is, one must scrape off the decorations or spoil the gloss before using it. However, that same section of the Commentary states that an “oil-colored” bowl is acceptable. This apparently refers to the practice of coating an iron bowl with oil before firing it to give it a glossy protective surface.
+
+     - `《波羅夷》二`_\的《義註》中堅持，缽體不得被繪畫、刻有文字或其他裝飾，亦不可打磨至「如寶石般光亮」。若缽出現上述情況，則必須先刮除裝飾或破壞其光澤，方可使用。不過，同一處《義註》亦指出，呈「油色」的缽是可以接受的。這顯然是指在鐵缽燒製前，先於表面塗上一層油，使其形成一層具光澤的保護層的作法。
+
 .. _Mv.I.70.1: https://www.dhammatalks.org/vinaya/bmc/Section0054.html#Mv.I.70.1
 .. _《大品》.一.70.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_001/#0112a08
+.. _Pr 2: https://www.dhammatalks.org/vinaya/bmc/Section0010.html#Pr2
+.. _《波羅夷》二: {filename}Section0010%zh-hant.rst#Pr2
 
 (未完待續)
