@@ -59,11 +59,28 @@
 
    * - The Commentary to `Pr 2`_ insists that the bowl not be painted or incised with writing or other decorations, or polished to the point of being “glossy like a gem.” If it is, one must scrape off the decorations or spoil the gloss before using it. However, that same section of the Commentary states that an “oil-colored” bowl is acceptable. This apparently refers to the practice of coating an iron bowl with oil before firing it to give it a glossy protective surface.
 
-     - `《波羅夷》二`_\的《義註》中堅持，缽體不得被繪畫、刻有文字或其他裝飾，亦不可打磨至「如寶石般光亮」。若缽出現上述情況，則必須先刮除裝飾或破壞其光澤，方可使用。不過，同一處《義註》亦指出，呈「油色」的缽是可以接受的。這顯然是指在鐵缽燒製前，先於表面塗上一層油，使其形成一層具光澤的保護層的作法。
+     - `《波羅夷》二`_\的《義註》中堅持，缽不得被繪畫、刻有文字或其他裝飾，亦不可打磨至「如寶石般光亮」。若缽出現上述情況，則必須先刮除裝飾或破壞其光澤，方可使用。不過，同一處《義註》亦指出，呈「油色」的缽是可以接受的。這顯然是指在鐵缽燒製前，先於表面塗上一層油，使其形成一層具光澤的保護層的作法。
+
+   * - The stipulations for determining a bowl for use are discussed under `NP 21`_.
+     - 決意缽來使用的規定，於\ `《捨墮》二一`_\ 中討論。
+
+   * - In addition to the rules against using bowls made of prohibited materials, there are rules against going for alms with a gourd or a water pot, and against using a skull as a bowl.
+
+     - 除了禁止使用由違禁材質製成的缽的戒條之外，還有戒條禁止持葫蘆或水罐去托缽，也禁止使用頭骨作為缽。
+
+   * - .. container:: mx-2
+
+          Now at that time a certain bhikkhu was one who used nothing but thrown away things. He carried a skull as a bowl. A woman, seeing him, screamed out in terror: “My god, what a demon this is!” People criticized and complained and spread it about, “How can these Sakyan-son monks carry a skull as a bowl, like goblins?” (§—following the Sub-commentary for the last sentence, and the Thai and Sri Lankan editions of the Canon for the reading *pisāco vatāyanti* in the woman’s scream).
+
+     - .. container:: mx-2
+
+          當時，有一位比丘只使用被丟棄的物品，他持頭骨作為缽。一位女人見狀，驚恐地尖叫道：「天啊！這真是個惡魔！」眾人對此批評，抱怨並傳播道：「這些釋迦子比丘，怎麼能像惡鬼一樣，持頭骨當缽呢？」（§——最後一句遵循《複註》，並參照泰國版與斯里蘭卡版《聖典》中，該女子尖叫聲拼讀為 *pisāco vatāyanti* 。）
 
 .. _Mv.I.70.1: https://www.dhammatalks.org/vinaya/bmc/Section0054.html#Mv.I.70.1
 .. _《大品》.一.70.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_001/#0112a08
 .. _Pr 2: https://www.dhammatalks.org/vinaya/bmc/Section0010.html#Pr2
 .. _《波羅夷》二: {filename}Section0010%zh-hant.rst#Pr2
+.. _NP 21: https://www.dhammatalks.org/vinaya/bmc/Section0015.html#NP21
+.. _《捨墮》二一: {filename}Section0015%zh-hant.rst#NP21
 
 (未完待續)
