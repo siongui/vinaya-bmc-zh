@@ -76,6 +76,10 @@
 
           當時，有一位比丘只使用被丟棄的物品，他持頭骨作為缽。一位女人見狀，驚恐地尖叫道：「天啊！這真是個惡魔！」眾人對此批評，抱怨並傳播道：「這些釋迦子比丘，怎麼能像惡鬼一樣，持頭骨當缽呢？」（§——最後一句遵循《複註》，並參照泰國版與斯里蘭卡版《聖典》中，該女子尖叫聲拼讀為 *pisāco vatāyanti* 。）
 
+   * - To protect the bowl from being scratched, one is allowed a circular bowl rest made either of tin or of lead. Many Communities interpret these two materials as setting the limits for the fanciest materials allowable for such a rest, and so they regard bamboo, wood, and other less valuable materials as allowable, too. There is an explicit prohibition against using bowl rests made from fancy materials or decorated with little figures or other ornamentation. Bowl rests may be planed to fit tightly with the bowl, and dragon teeth may be cut in them to keep them from slipping.
+
+     - 為防止缽刮傷，允許使用錫製或鉛製的圓形缽托。許多僧團將這兩種材質視為被允許的缽托的最珍貴材質的「上限」標準，因此認為竹、木及其他價值較低的材質亦在容許範圍內。明確禁止使用以珍貴材質製成，或裝飾有人物小像及其他紋飾的缽托。缽托可經刨削修整，使其與缽緊密貼合；亦可在其上刻出「龍齒」（鋸齒狀刻痕），以防滑動。
+
 .. _Mv.I.70.1: https://www.dhammatalks.org/vinaya/bmc/Section0054.html#Mv.I.70.1
 .. _《大品》.一.70.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_001/#0112a08
 .. _Pr 2: https://www.dhammatalks.org/vinaya/bmc/Section0010.html#Pr2
