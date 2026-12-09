@@ -80,6 +80,10 @@
 
      - 為防止缽刮傷，允許使用錫製或鉛製的圓形缽托。許多僧團將這兩種材質視為被允許的缽托的最珍貴材質的「上限」標準，因此認為竹、木及其他價值較低的材質亦在容許範圍內。明確禁止使用以珍貴材質製成，或裝飾有人物小像及其他紋飾的缽托。缽托可經刨削修整，使其與缽緊密貼合；亦可在其上刻出「龍齒」（鋸齒狀刻痕），以防滑動。
 
+   * - The Canon does not mention lids for bowls, although these are now used universally throughout Theravādin countries. The Great Standards would seem to apply here in not allowing them to be made from fancy materials or to be decorated with little figures or other ornamentation, but for some reason the Commentary to `Pr 2`_ allows them to be decorated. It doesn’t explain why.
+
+     - 《聖典》中並未提及缽蓋，儘管這類物品如今在上座部佛教國家已相當普遍。根據《四大教示》，缽蓋不應由華貴材質製成，也不得裝飾有人物或其他紋飾；然而，出於某種理由，\ `《波羅夷》二`_\ 的《義註》卻允許對其進行裝飾，但並未說明原因。
+
 .. _Mv.I.70.1: https://www.dhammatalks.org/vinaya/bmc/Section0054.html#Mv.I.70.1
 .. _《大品》.一.70.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_001/#0112a08
 .. _Pr 2: https://www.dhammatalks.org/vinaya/bmc/Section0010.html#Pr2
