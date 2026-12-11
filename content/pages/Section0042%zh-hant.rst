@@ -84,6 +84,18 @@
 
      - 《聖典》中並未提及缽蓋，儘管這類物品如今在上座部佛教國家已相當普遍。根據《四大教示》，缽蓋不應由華貴材質製成，也不得裝飾有人物或其他紋飾；然而，出於某種理由，\ `《波羅夷》二`_\ 的《義註》卻允許對其進行裝飾，但並未說明原因。
 
+   * - There is a strict etiquette in using, washing, and storing the bowl. Scraps, bones, and waste water should not be thrown away in the bowl. A waste receptacle is allowed for this purpose. According to the Commentary, *waste water* here means water used to rinse the mouth, but it also covers water used for washing the hands or feet. The Commentary goes on to say that, when eating, one may put down the remainder of half-eaten food in the bowl, but not if it has already been in the mouth.
+
+     - 在使用、清洗及收納缽時，有著嚴格的威儀。殘渣、骨頭及廢水不可丟入缽內；此目的允許使用廢棄物容器。根據《義註》，此處的「\ *廢水*\ 」指漱口後的水，但也涵蓋洗手或洗腳後的水。《義註》進一步指出，進食時，可將吃到一半的食物的剩餘部分暫置於缽內；但若食物已進入過口腔，則不可放入缽中。
+
+   * - When the bowl has been washed, it should be put away only after having been dried (in the sun, if the sun is out). Before drying it in the sun, one should first pour out and wipe away any water in it. And one should not leave it in the sun longer than is needed to ensure that it is fully dry.
+
+     - 缽清洗後，應先將其乾燥（若有陽光，可置於陽光下曬乾）再收起來。在將其乾燥之前，應先將缽內的水倒掉並將水擦拭乾淨。此外，曬太陽的時間不應長過確保缽已完全乾燥所需的時間。
+
+   * - To avoid dropping the bowl, one should not open a door while carrying a bowl in one’s hand. According to the Commentary, this prohibition covers opening the door with any part of one’s body; *opening a door* includes opening the latch or the lock; *in one’s hand* means supported by any part of one’s body (as, for example, holding the bowl between the knees), although there is an exception if the bowl is hanging by a strap from one’s shoulder.
+
+     - 為了避免缽掉落，手裡持缽時不應開門。根據《義註》，此禁令涵蓋了利用身體任何部位來開門的行為；\ *開門*\ 包含解開門閂或鎖具。\ *手裡*\ 指由身體任何部位支撐著缽（例如將缽夾在雙膝之間）；不過，若缽是以帶子懸掛於肩上，則不在此限。
+
 .. _Mv.I.70.1: https://www.dhammatalks.org/vinaya/bmc/Section0054.html#Mv.I.70.1
 .. _《大品》.一.70.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_001/#0112a08
 .. _Pr 2: https://www.dhammatalks.org/vinaya/bmc/Section0010.html#Pr2
