@@ -96,6 +96,10 @@
 
      - 為了避免缽掉落，手裡持缽時不應開門。根據《義註》，此禁令涵蓋了利用身體任何部位來開門的行為；\ *開門*\ 包含解開門閂或鎖具。\ *手裡*\ 指由身體任何部位支撐著缽（例如將缽夾在雙膝之間）；不過，若缽是以帶子懸掛於肩上，則不在此限。
 
+   * - To prevent damage to the bowl, one should not leave it aside at the edge of a ledge (and, by extension, a table), at the edge of a small ledge outside a wall, on a bed, a bench, an umbrella, or on one’s lap. (“Now at that time, bhikkhus left their bowls on their laps; in a lapse of mindfulness, they got up. The bowls broke.”) The bowl should also not be hung up (e.g., from a strap over a hook or from a peg in the wall). The Commentary notes that if a ledge is wide enough so that the bowl, if tipped over, would remain on the ledge, one is permitted to place it there. The same allowance would apply to placing a bowl on a table as well. The Commentary also states that one may leave the bowl on one’s lap if the bowl is hanging from one’s shoulder by a strap.
+
+     - 為了避免缽受損，不應將缽留置在邊緣處（推而廣之，桌子的邊緣）、牆外狹窄的邊緣上，床上、長凳上、雨傘上，或是膝蓋上。（「當時，比丘們將缽放在膝蓋上；失去正念起身，結果缽就摔破了。」）也不應將缽懸掛起來（例如利用帶子掛在掛鉤上，或是掛在牆上的釘子上）。《義註》指出，若檯面寬度足夠，即使缽傾倒也仍在檯面上，則允許將缽放置於其上；同樣的開緣，若桌子寬度足夠，亦可將缽置於桌上。《義註》也提到，若缽是以帶子懸掛於肩上，則可將缽置於膝蓋上。
+
 .. _Mv.I.70.1: https://www.dhammatalks.org/vinaya/bmc/Section0054.html#Mv.I.70.1
 .. _《大品》.一.70.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_001/#0112a08
 .. _Pr 2: https://www.dhammatalks.org/vinaya/bmc/Section0010.html#Pr2
