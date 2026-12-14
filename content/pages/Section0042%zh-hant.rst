@@ -100,6 +100,14 @@
 
      - 為了避免缽受損，不應將缽留置在邊緣處（推而廣之，桌子的邊緣）、牆外狹窄的邊緣上，床上、長凳上、雨傘上，或是膝蓋上。（「當時，比丘們將缽放在膝蓋上；失去正念起身，結果缽就摔破了。」）也不應將缽懸掛起來（例如利用帶子掛在掛鉤上，或是掛在牆上的釘子上）。《義註》指出，若檯面寬度足夠，即使缽傾倒也仍在檯面上，則允許將缽放置於其上；同樣的開緣，若桌子寬度足夠，亦可將缽置於桌上。《義註》也提到，若缽是以帶子懸掛於肩上，則可將缽置於膝蓋上。
 
+   * - Different Communities differ in how they interpret the rule against leaving the bowl on one’s lap. Some interpret the word *leaving* as meaning holding the bowl on one’s lap without at the same time holding it with one’s hand, and apply it to the way one dries the bowl. Some interpret the word *lap* as meaning the lap formed when sitting on a chair or similar piece of furniture, and not the lap formed when sitting cross-legged on the floor. Others include the cross-legged lap under the word *lap* here, and insist that one should kneel on the ground, for example, while drying the bowl and refrain from placing the bowl on the lap in any way.
+
+     - 對於「不得將缽留置於大腿上」此戒條，不同僧團有著不同的詮釋。有些將「\ *留置*\ 」一詞解讀為：將缽放在大腿上，但手並未同時扶持著缽，並將此戒條應用於擦拭缽的情境中。有些則將「\ *大腿*\ 」一詞限定為坐在椅子或類似家具上所形成的大腿空間，而不包含盤腿坐在地上時所形成的大腿空間。還有一派則認為，盤腿坐時的大腿空間也包含在「\ *大腿*\ 」一詞的範圍內；他們主張，在擦拭缽時應採取跪在地上，且無論如何都不應將缽放在大腿上。
+
+   * - A bowl may be stored on a mat or a piece of cloth. For further protection one is allowed to store it in a bowl-holder, a bowl-shelf, or a bowl-chest. According to the Commentary, the bowl-holder is something placed on the ground, and may be made of creepers, sticks, or wood. It notes that one should not stack more than three bowls on top of one another in a bowl-holder. As for the bowl-chest, it says that it may be made of wood or brick/tile. One is also allowed a bowl-bag for storing the bowl in any of these places, although the Commentary to `Pr 2`_ insists that the bag not be decorated.
+
+     - 缽可以存放在墊子或布料上。為了提供更進一步的保護，亦允許將其存放於缽托、缽架或缽櫃之中。根據《義註》，缽托置於地面上，可由藤蔓、枝條或木材製成；它指出，在缽托上堆疊缽時，數量不得超過三個。至於「缽櫃」，它說可由木材或磚瓦建造而成。此外，亦允許「缽袋」來存放缽；不過，針對\ `《波羅夷》二`_\ 的《義註》特別強調，此類袋子不得有任何裝飾。
+
 .. _Mv.I.70.1: https://www.dhammatalks.org/vinaya/bmc/Section0054.html#Mv.I.70.1
 .. _《大品》.一.70.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_001/#0112a08
 .. _Pr 2: https://www.dhammatalks.org/vinaya/bmc/Section0010.html#Pr2
