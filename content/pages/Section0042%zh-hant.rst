@@ -108,11 +108,19 @@
 
      - 缽可以存放在墊子或布料上。為了提供更進一步的保護，亦允許將其存放於缽托、缽架或缽櫃之中。根據《義註》，缽托置於地面上，可由藤蔓、枝條或木材製成；它指出，在缽托上堆疊缽時，數量不得超過三個。至於「缽櫃」，它說可由木材或磚瓦建造而成。此外，亦允許「缽袋」來存放缽；不過，針對\ `《波羅夷》二`_\ 的《義註》特別強調，此類袋子不得有任何裝飾。
 
+   * - The Commentary to Cv.V states that if there are no mats, cloths, holders, shelves, or chests, one may place a bowl—always upside down—on sand or on a floor that won’t scratch or otherwise harm it. It imposes a dukkaṭa for leaving the bowl on a hard, scratchy floor, on dirt, or on dust. This is probably based on the incoming bhikkhu’s duties (see `Chapter 9`_): “When putting away the bowl, take the bowl in one hand, feel under the bed or bench with the other hand, and place the bowl there, but do not place it on bare ground.”
+
+     - `《小品》.五`_\ 的《義註》指出，若無墊子、布、支托、架子或櫃子，可將缽——務必開口朝下——置於沙地，或置於不會造成刮傷或其他損壞的地板上。若將缽置於堅硬且易刮傷的地板、泥土或灰塵之上，則構成《突吉羅》。這可能是基於來訪比丘的職責（參見\ `第九章`_\ ）：「收置缽時，一手持缽，另一手探入床鋪或長凳下方，將缽置於該處；但勿將缽直接放在裸露的地面上。」
+
 .. _Mv.I.70.1: https://www.dhammatalks.org/vinaya/bmc/Section0054.html#Mv.I.70.1
 .. _《大品》.一.70.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_001/#0112a08
 .. _Pr 2: https://www.dhammatalks.org/vinaya/bmc/Section0010.html#Pr2
 .. _《波羅夷》二: {filename}Section0010%zh-hant.rst#Pr2
 .. _NP 21: https://www.dhammatalks.org/vinaya/bmc/Section0015.html#NP21
 .. _《捨墮》二一: {filename}Section0015%zh-hant.rst#NP21
+.. _Chapter 9: https://www.dhammatalks.org/vinaya/bmc/Section0048.html#BMC2chapter9
+.. _《小品》.五: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/
+.. _第九章: https://www.dhammatalks.org/vinaya/bmc/Section0048.html#BMC2chapter9
+.. TODO FIXME: 第九章
 
 (未完待續)
