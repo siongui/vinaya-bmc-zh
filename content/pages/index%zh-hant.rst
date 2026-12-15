@@ -1102,7 +1102,7 @@
      - `\　　　　缽 <{filename}Section0042%zh-hant.rst#sigil_toc_id_74>`__
 
    * - `\　　　　Footwear <https://www.dhammatalks.org/vinaya/bmc/Section0042.html#sigil_toc_id_75>`__
-     - 　　　　鞋類
+     - `\　　　　鞋類 <{filename}Section0042%zh-hant.rst#sigil_toc_id_75>`__
 
    * - `\　　　　Water strainers <https://www.dhammatalks.org/vinaya/bmc/Section0042.html#sigil_toc_id_76>`__
      - 　　　　濾水器

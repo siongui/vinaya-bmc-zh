@@ -123,4 +123,26 @@
 .. _第九章: https://www.dhammatalks.org/vinaya/bmc/Section0048.html#BMC2chapter9
 .. TODO FIXME: 第九章
 
+.. _sigil_toc_id_75:
+
+.. raw:: html
+
+   <span id="sigil_toc_id_75"></span>
+
+.. list-table::
+   :class: table is-bordered is-striped is-narrow stack-th-td-on-mobile
+   :widths: auto
+
+   * - .. container:: is-size-5 has-text-weight-bold
+
+          Footwear
+
+     - .. container:: is-size-5 has-text-weight-bold
+
+          鞋類
+
+   * - The Canon mentions two kinds of footwear, leather footwear *(upahana)* and non-leather footwear *(pāduka)*. Generally speaking, leather footwear—of very specific sorts—is allowable, while non-leather is not. At present, using the Great Standards, rubber is included under leather for the purposes of these rules.
+
+     - 《聖典》中提及兩類鞋：皮革製者\ *（upahana）*\ 與非皮革製者\ *（pāduka）*\ 。一般而言，特定種類的皮革鞋履是被允許的，而非皮革製者則不被允許。目前，使用《四大教示》，就這些戒條的目的而言，橡膠材質被包括於皮革之中。
+
 (未完待續)
