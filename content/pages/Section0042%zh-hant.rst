@@ -145,4 +145,20 @@
 
      - 《聖典》中提及兩類鞋：皮革製者\ *（upahana）*\ 與非皮革製者\ *（pāduka）*\ 。一般而言，特定種類的皮革鞋履是被允許的，而非皮革製者則不被允許。目前，使用《四大教示》，就這些戒條的目的而言，橡膠材質被包括於皮革之中。
 
+   * - .. container:: is-size-6 has-text-weight-bold
+
+          *Leather footwear*
+
+     - .. container:: is-size-6 has-text-weight-bold
+
+          *皮革鞋*
+
+   * - A bhikkhu in the middle Ganges Valley may wear new leather sandals only if the soles are made from a single layer of leather. He may wear multi-layer sandals if they are cast-off, which according to the Commentary means that they have been worn (presumably, by someone else) at least once. Outside of the middle Ganges Valley, one may wear multi-layer sandals even if they are new.
+
+     - 在恆河中游地區的比丘若要穿著新皮革製涼鞋，其鞋底必須僅由單層皮革製成；可以穿著多層涼鞋，前提是這些涼鞋屬於丟棄物，根據《義註》，這意味著它們至少已被穿過一次（推測應是由他人穿過）。至於恆河中游地區以外，即便涼鞋是新的，亦可穿著多層皮革製成涼鞋。
+
+   * - Sandals may not be worn if the soles or the straps are entirely blue (or green), entirely yellow, entirely blood-red, entirely crimson, entirely black, entirely orange, or entirely beige. According to the Commentary, if one takes a cloth and wipes the soles and straps with dye to spoil the color, even if only a little, the sandals will then be acceptable. At present, one may use a pen to mark them to serve the same purpose.
+
+     - 若涼鞋的鞋底或繫帶呈現全藍（或全綠）、全黃、全血紅、全深紅、全黑、全橘或全米色，則不可穿著。根據《義註》，若取一塊布沾染顏料擦拭鞋底與繫帶，藉此破壞其原本的顏色，即便僅是些微，該涼鞋便可穿著。現今亦可用筆在鞋上做記號，以達到同樣的目的。
+
 (未完待續)
