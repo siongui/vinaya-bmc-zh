@@ -155,10 +155,14 @@
 
    * - A bhikkhu in the middle Ganges Valley may wear new leather sandals only if the soles are made from a single layer of leather. He may wear multi-layer sandals if they are cast-off, which according to the Commentary means that they have been worn (presumably, by someone else) at least once. Outside of the middle Ganges Valley, one may wear multi-layer sandals even if they are new.
 
-     - 在恆河中游地區的比丘若要穿著新皮革製涼鞋，其鞋底必須僅由單層皮革製成；可以穿著多層涼鞋，前提是這些涼鞋屬於丟棄物，根據《義註》，這意味著它們至少已被穿過一次（推測應是由他人穿過）。至於恆河中游地區以外，即便涼鞋是新的，亦可穿著多層皮革製成涼鞋。
+     - 在恆河中游地區\ :small:`[譯註：佛教中國 majjhima-desa]`\ 的比丘若要穿著新皮革製涼鞋，其鞋底必須僅由單層皮革製成；可以穿著多層涼鞋，前提是這些涼鞋屬於丟棄物，根據《義註》，這意味著它們至少已被穿過一次（推測應是由他人穿過）。至於恆河中游地區以外，即便涼鞋是新的，亦可穿著多層皮革製成涼鞋。
 
    * - Sandals may not be worn if the soles or the straps are entirely blue (or green), entirely yellow, entirely blood-red, entirely crimson, entirely black, entirely orange, or entirely beige. According to the Commentary, if one takes a cloth and wipes the soles and straps with dye to spoil the color, even if only a little, the sandals will then be acceptable. At present, one may use a pen to mark them to serve the same purpose.
 
      - 若涼鞋的鞋底或繫帶呈現全藍（或全綠）、全黃、全血紅、全深紅、全黑、全橘或全米色，則不可穿著。根據《義註》，若取一塊布沾染顏料擦拭鞋底與繫帶，藉此破壞其原本的顏色，即便僅是些微，該涼鞋便可穿著。現今亦可用筆在鞋上做記號，以達到同樣的目的。
+
+   * - The following types of footwear, even when made with leather, are not allowed: footwear with heel-coverings (such as sandals with heel straps), boots (or sandals with straps up the calf), shoes, footwear stuffed with cotton (or kapok), decorated with partridge (or quail) wings, with toes pointed like rams’ horns, with toes pointed like goats’ horns, with toes pointed like scorpion tails, footwear with peacock feathers sewn around it, and other types of decorated footwear. Also not allowed is leather footwear embellished with lion skin, tiger skin, leopard skin, black antelope skin, otter skin, cat skin, squirrel skin, or flying fox skin. The Commentary states that if one removes the offensive part of the footwear, one is allowed to wear what remains. It also states that the allowance for new multi-layer leather footwear in outlying areas implies that all skins (except human skin) are allowable for footwear there as well, but it is hard to understand why this would be so.
+
+     - 以下各類鞋，即使是以皮革製成，亦屬不被允許：帶有後跟包覆結構的鞋（例如帶有後跟繫帶的涼鞋）、靴子（或繫帶延伸至小腿的涼鞋）、一般鞋子、內部填充棉花（或木棉）的鞋、裝飾有鷓鴣（或鵪鶉）翅膀的鞋、鞋尖呈公羊角狀、山羊角狀或蠍子尾狀的鞋、周圍縫綴孔雀羽毛的鞋，以及其他經過裝飾的鞋。此外，若皮革鞋上裝飾有獅皮、虎皮、豹皮、黑羚羊皮、水獺皮、貓皮、松鼠皮或狐蝠皮，亦屬不被允許。《義註》中指出，若將鞋上不合規的部分移除，則可穿著剩餘的部分。《義註》亦提到，由於邊地\ :small:`[譯註：指佛教中國（恆河中游）之外]`\ 獲准使用新的多層皮革鞋，這意味著在邊地，除人皮外，各類動物皮毛皆可用於製作鞋；然而，此種說法的依據令人費解。
 
 (未完待續)
