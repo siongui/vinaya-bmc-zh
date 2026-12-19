@@ -169,4 +169,8 @@
 
      - 隨著比丘來到西方，不可避免會產生一個問題：在天氣寒冷——特別是有雪時——的情況下，是否應允許穿著靴子或一般鞋子？雖然並未針對有病（或有患病之虞）時使用此類鞋設有明確的開緣，但曾有過先例：鑑於邊地地面多岩石且崎嶇不平，佛陀曾准許在恆河中游以外的比丘穿著多層皮革製成的鞋。以此為先例，在有冰雪的地區，針對合適鞋履給予相應的開緣，這似乎是合理的。。
 
+   * - The original intent of allowing leather footwear was apparently for use in the wilderness, for there are rules allowing its use in inhabited areas only when ill (in a way that would be aggravated by going barefoot), and in monasteries only when one’s feet are split, when one is suffering from corns, or when one plans to get up on a bed or bench. (What this last allowance apparently means is that, prior to getting up on a bed or bench, a bhikkhu walking on the ground or a dirt floor may wear leather footwear to keep his feet from getting dirty, but when actually getting up on the bed or bench he should remove his footwear.) Eventually, however, leather footwear was generally allowed in monastery grounds (but not in dwellings or other buildings with treated floors, and not on furniture) even without these special circumstances. The Commentary, however, indicates that footwear should be removed in the vicinity of stūpas and other places deserving respect.
+
+     - 允許皮革製鞋履的初衷，顯然是為了在林野環境中使用；因為有戒條規定，在俗家間，僅限於有病（且赤腳而行會導致病情加重）的情況下才准許使用；而在寺院內，則僅限於腳部龜裂、長雞眼，或是準備登上床鋪或長凳時才准許使用。（最後這一項開緣顯然意味著：比丘在地面或髒地板上行走，在登上床鋪或長凳之前，可先穿上皮革製鞋履以防雙腳弄髒；但實際登上床鋪或長凳時，則應將鞋履脫下。）不過，後來在寺院範圍內，一般也已准許皮革製鞋履（但不得穿入居所或其他鋪設地板的建築物內，也不得穿著鞋履登上家具）。然而，《義註》指出，在佛塔（stūpa）及其他應受敬重之處的周邊，仍應將鞋履脫下。
+
 (未完待續)
