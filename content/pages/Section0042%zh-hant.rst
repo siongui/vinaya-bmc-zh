@@ -173,4 +173,24 @@
 
      - 允許皮革製鞋履的初衷，顯然是為了在林野環境中使用；因為有戒條規定，在俗家間，僅限於有病（且赤腳而行會導致病情加重）的情況下才准許使用；而在寺院內，則僅限於腳部龜裂、長雞眼，或是準備登上床鋪或長凳時才准許使用。（最後這一項開緣顯然意味著：比丘在地面或髒地板上行走，在登上床鋪或長凳之前，可先穿上皮革製鞋履以防雙腳弄髒；但實際登上床鋪或長凳時，則應將鞋履脫下。）不過，後來在寺院範圍內，一般也已准許皮革製鞋履（但不得穿入居所或其他鋪設地板的建築物內，也不得穿著鞋履登上家具）。然而，《義註》指出，在佛塔（stūpa）及其他應受敬重之處的周邊，仍應將鞋履脫下。
 
+   * - .. container:: is-size-6 has-text-weight-bold
+
+          *Non-leather footwear*
+
+     - .. container:: is-size-6 has-text-weight-bold
+
+          *非皮革鞋*
+
+   * - The only allowable types of non-leather footwear are the shoes kept in urinals, privies, and rinsing-rooms (rooms where one wipes oneself clean after using a restroom). The Commentary indicates that this allowance refers to footrests fixed permanently on the floor in these places, and the rules covering these places (`Cv.V.35.2-4`_, see `Chapter 7`_; `Cv.VIII.10.3`_, see `Chapter 9`_) suggest that this is so: The footrests are designed to make it more comfortable while urinating, defecating, and rinsing oneself off.
+
+     - 在非皮革鞋中，唯一允許使用的類型，是那些放置於小便斗、廁所及沖洗間（如廁後把自己擦乾淨的房間）內的鞋。《義註》指出，此開緣所指的乃是永久固定於上述場所地面上的踏腳處；而涵蓋這些場所的相關戒條（\ `《小品》.五.35.2-4`_\ ，參見\ `第七章`_\ ；\ `《小品》.八.10.3`_\ ，參見\ `第九章`_\ ）暗示確實如此：這些踏腳處的設計，旨在讓排尿、排便及沖洗時，能更為舒適。
+
+.. _Cv.V.35.2-4: https://www.dhammatalks.org/vinaya/bmc/Section0046.html#Cv.V.35.2
+.. _Chapter 7: https://www.dhammatalks.org/vinaya/bmc/Section0046.html#BMC2chapter7
+.. _Cv.VIII.10.3: https://www.dhammatalks.org/vinaya/bmc/Section0048.html#Cv.VIII.10.3
+.. _《小品》.五.35.2-4: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0188a14
+.. _第七章: https://www.dhammatalks.org/vinaya/bmc/Section0046.html#BMC2chapter7
+.. TODO FIXME: 第七章
+.. _《小品》.八.10.3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_018/#0301a12
+
 (未完待續)
