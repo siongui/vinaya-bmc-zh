@@ -185,6 +185,10 @@
 
      - 在非皮革鞋中，唯一允許使用的類型，是那些放置於小便斗、廁所及沖洗間（如廁後把自己擦乾淨的房間）內的鞋。《義註》指出，此開緣所指的乃是永久固定於上述場所地面上的踏腳處；而涵蓋這些場所的相關戒條（\ `《小品》.五.35.2-4`_\ ，參見\ `第七章`_\ ；\ `《小品》.八.10.3`_\ ，參見\ `第九章`_\ ）暗示確實如此：這些踏腳處的設計，旨在讓排尿、排便及沖洗時，能更為舒適。
 
+   * - Non-leather footwear meant for walking is not allowed under any circumstances. Under this category the Canon lists the following: wooden footwear, footwear woven of palmyra-leaves, bamboo-leaves, grass, muñja grass, reeds, marshy date-palm, lotus fibers, footwear knitted from wool, footwear made with gold, silver, gems, lapis lazuli, crystal, bronze, glass (mirrors), tin, lead, or copper. The prohibition against footwear knitted from wool raises the question of socks. Using the Great Standards, the allowance for appropriate footwear in outlying-districts, mentioned above, has been applied here as well.
+
+     - 任何情況下都不允許穿著非皮革鞋用於步行。此類別中，《聖典》列舉了以下：木制鞋、棕櫚葉、竹葉、草、文殊草、蘆葦、沼生刺葵、蓮纖維編織的鞋、羊毛編織的鞋，以及用金、銀、寶石、青金石、水晶、青銅、玻璃（鏡子）、錫、鉛或銅製成的鞋。禁止穿著羊毛編織的鞋，也引出了襪子的問題。使用《四大教示》，上面提到的邊地允許合適鞋履的開緣，此處亦適用。
+
 .. _Cv.V.35.2-4: https://www.dhammatalks.org/vinaya/bmc/Section0046.html#Cv.V.35.2
 .. _Chapter 7: https://www.dhammatalks.org/vinaya/bmc/Section0046.html#BMC2chapter7
 .. _Cv.VIII.10.3: https://www.dhammatalks.org/vinaya/bmc/Section0048.html#Cv.VIII.10.3
