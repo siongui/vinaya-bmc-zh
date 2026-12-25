@@ -219,9 +219,22 @@
 
      - 濾水器是另一項基本必需品，用於提供潔淨的水，並保護水中的小生物免受傷害（參見\ `《波逸提》二十`_\ 和\ `六二`_\ ）。允許使用三種個人濾水器，儘管第一種在任何文獻中都沒有定義：濾水器、勺形過濾器（根據《義註》，它由三根木棍綁在一起作為濾布的框架組成）、圓柱形濾水器（有點像一個罐子，一端開口，用濾布覆蓋，另一端有一個小孔）。\ `《波羅夷》二`_\ 的《義註》強調，濾水器上不得有繪畫或雕刻裝飾。
 
+   * - `Cv.V.13.3`_ tells the following cautionary tale:
+     - `《小品》.五.13.3`_ 講述了以下警示故事：
+
+   * - .. container:: mx-2
+
+          Now at that time two bhikkhus were traveling along a main road among the Kosalans. One of them indulged in bad habits. The other said, “Don’t do that sort of thing, my friend. It’s not proper.” The (first) bhikkhu carried a grudge. Then the (second) bhikkhu, overcome with thirst, said to the bhikkhu carrying the grudge, “Give me your water strainer, my friend. I want to take a drink.” The bhikkhu carrying the grudge didn’t give it. The bhikkhu overcome with thirst died.
+
+     - .. container:: mx-2
+
+          那時，兩位比丘沿著拘薩羅國的一條大路而行。其中一位比丘沉溺於不良習慣。另一位比丘說：「朋友，不要做那種事，這不合宜。」（第一位）比丘心懷怨恨。後來，（第二位）比丘口渴難耐，便對心懷怨恨的比丘說：「朋友，把你的濾水器給我，我想喝點水。」心懷怨恨的比丘沒有給。該口渴難耐的比丘死了。
+
 .. _Pc 20: https://www.dhammatalks.org/vinaya/bmc/Section0017.html#Pc20
 .. _62: https://www.dhammatalks.org/vinaya/bmc/Section0022.html#Pc62
 .. _《波逸提》二十: {filename}Section0017%zh-hant.rst#Pc20
 .. _六二: {filename}Section0022%zh-hant.rst#Pc62
+.. _Cv.V.13.3: https://www.dhammatalks.org/vinaya/bmc/Section0042.html#Cv.V.13.3
+.. _《小品》.五.13.3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0161a01
 
 (未完待續)
