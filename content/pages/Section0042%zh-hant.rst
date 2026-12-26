@@ -222,13 +222,25 @@
    * - `Cv.V.13.3`_ tells the following cautionary tale:
      - `《小品》.五.13.3`_ 講述了以下警示故事：
 
-   * - .. container:: mx-2
+   * - .. container:: mx-4
 
           Now at that time two bhikkhus were traveling along a main road among the Kosalans. One of them indulged in bad habits. The other said, “Don’t do that sort of thing, my friend. It’s not proper.” The (first) bhikkhu carried a grudge. Then the (second) bhikkhu, overcome with thirst, said to the bhikkhu carrying the grudge, “Give me your water strainer, my friend. I want to take a drink.” The bhikkhu carrying the grudge didn’t give it. The bhikkhu overcome with thirst died.
 
-     - .. container:: mx-2
+     - .. container:: mx-4
 
-          那時，兩位比丘沿著拘薩羅國的一條大路而行。其中一位比丘沉溺於不良習慣。另一位比丘說：「朋友，不要做那種事，這不合宜。」（第一位）比丘心懷怨恨。後來，（第二位）比丘口渴難耐，便對心懷怨恨的比丘說：「朋友，把你的濾水器給我，我想喝點水。」心懷怨恨的比丘沒有給。該口渴難耐的比丘死了。
+          那時，兩位比丘沿著\ `拘薩羅`_\ 的一條大路而行。其中一位比丘沉溺於不良習慣。另一位比丘說：「朋友，不要做那種事，這不合宜。」（第一位）比丘心懷怨恨。後來，（第二位）比丘口渴難耐，便對心懷怨恨的比丘說：「朋友，把你的濾水器給我，我想喝點水。」心懷怨恨的比丘沒有給。該口渴難耐的比丘死了。
+
+   * - As a result of this incident, the Buddha formulated two rules: “When a traveling bhikkhu is asked for a water-strainer, it is not not to be given… And a bhikkhu is not to go traveling without a water strainer… If there is no water-strainer or water-strainer cylinder, even the corner of the outer robe may be determined (saying):
+
+     - 因這件事件，佛陀制定了兩條戒條：「當旅行的比丘被要求提供濾水器時，不得不給……且比丘不帶濾水器不得旅行……如果沒有濾水器或濾水筒，甚至可以用外衣的一角來決意（說）：
+
+   * - .. container:: mx-4
+
+          *‘Iminā parissavetvā pivissāmi* (Having strained with this, I will drink).’”
+
+     - .. container:: mx-4
+
+          *『Iminā parissavetvā pivissāmi* （以此過濾之後，我將要喝）。』」
 
 .. _Pc 20: https://www.dhammatalks.org/vinaya/bmc/Section0017.html#Pc20
 .. _62: https://www.dhammatalks.org/vinaya/bmc/Section0022.html#Pc62
@@ -236,5 +248,6 @@
 .. _六二: {filename}Section0022%zh-hant.rst#Pc62
 .. _Cv.V.13.3: https://www.dhammatalks.org/vinaya/bmc/Section0042.html#Cv.V.13.3
 .. _《小品》.五.13.3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0161a01
+.. _拘薩羅: https://zh.wikipedia.org/wiki/%E6%8B%98%E8%96%A9%E7%BE%85
 
 (未完待續)
