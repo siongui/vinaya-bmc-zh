@@ -242,6 +242,14 @@
 
           *『Iminā parissavetvā pivissāmi* （以此過濾之後，我將要喝）。』」
 
+   * - For straining large amounts of water, two methods are allowed: The first is using a water-strainer mounted on sticks. This, according to the Commentary, is like a dyer’s strainer for lye-water: a ladder with four steps is placed over a basin, with cloth draped over the steps. Water is poured in the middle section, between steps two and three, and then flows through the cloth to fill the sections of the basin on either side.
+
+     - 過濾大量的水允許兩種方法：第一種是使用架在棍子上的濾水器。根據《義註》，這類似於染工過濾鹼液的過濾器：將一個四級台階的梯子放在盆上，台階上蓋上布。水從中間部分（第二級和第三級台階之間）倒入，然後水會流過布，灌滿盆的兩側。
+
+   * - The second allowance is for using a filter cloth spread in the water (of a lake, river, or other large body of water). The Commentary’s directions: Tie a filter cloth to four stakes, let it sag in the middle to below the surface of the water, and take water from the filtered water in the middle above the cloth.
+
+     - 第二種開緣是在水中（湖泊、河流或其他大型水體）鋪上濾布。《義註》指示：將濾布綁在四根木樁上，使其中間下垂至水面下，然後從濾布上方中間的過濾水中取水。
+
 .. _Pc 20: https://www.dhammatalks.org/vinaya/bmc/Section0017.html#Pc20
 .. _62: https://www.dhammatalks.org/vinaya/bmc/Section0022.html#Pc62
 .. _《波逸提》二十: {filename}Section0017%zh-hant.rst#Pc20
