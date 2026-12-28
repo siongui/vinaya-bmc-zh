@@ -1108,7 +1108,7 @@
      - `\　　　　濾水器 <{filename}Section0042%zh-hant.rst#sigil_toc_id_76>`__
 
    * - `\　　　　Miscellaneous accessories <https://www.dhammatalks.org/vinaya/bmc/Section0042.html#sigil_toc_id_77>`__
-     - 　　　　雜項附屬物
+     - `\　　　　雜項附屬物 <{filename}Section0042%zh-hant.rst#sigil_toc_id_77>`__
 
    * - `\　　　Rules <https://www.dhammatalks.org/vinaya/bmc/Section0042.html#sigil_toc_id_78>`__
      - 　　　戒條

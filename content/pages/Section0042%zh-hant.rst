@@ -258,4 +258,26 @@
 .. _《小品》.五.13.3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0161a01
 .. _拘薩羅: https://zh.wikipedia.org/wiki/%E6%8B%98%E8%96%A9%E7%BE%85
 
+.. _sigil_toc_id_77:
+
+.. raw:: html
+
+   <span id="sigil_toc_id_77"></span>
+
+.. list-table::
+   :class: table is-bordered is-striped is-narrow stack-th-td-on-mobile
+   :widths: auto
+
+   * - .. container:: is-size-5 has-text-weight-bold
+
+          Miscellaneous accessories
+
+     - .. container:: is-size-5 has-text-weight-bold
+
+          雜項附屬物
+
+   * - A bhikkhu is allowed to own an umbrella/sunshade and to use it in the area of the monastery—although again, as with footwear, he should lower the umbrella as a sign of respect near a stūpa. He is also allowed to use it outside the monastery when he is ill. According to the Commentary, *ill* here includes when he is feverish or in an irritable mood, when he has weak eyes or any other condition that might be aggravated by not using an umbrella. The Commentary goes on to say that when there is rain, one may use an umbrella to protect one’s robes; and when on a journey, one may use an umbrella as a protection against wild animals and thieves (!). The objection against using an umbrella without good reason seems to be that in ancient times it was considered a sign of rank and ostentation. Thus the Commentary goes on to say that an umbrella made out of a single very large leaf—as is sometimes used in Sri Lanka—is allowable in all circumstances, probably because it carries no connotations of rank. The Commentary to `Pr 2`_ adds that umbrellas with fancy decorations should never be used. If the decorations are on the handle, one may use the umbrella only after scraping them off or wrapping the entire handle in thread so that they cannot be seen.
+
+     - 比丘被允許擁有傘具/遮陽物，並在寺院範圍內使用；然而，如同鞋履一般，靠近佛塔（stūpa）時，應將傘放低，以示恭敬。若有病，在寺院外亦被允許使用。根據《義註》，「\ *有病*\ 」在此涵蓋了發燒、情緒煩躁、視力不佳，或其他若不使用傘具便可能導致病情加重的情況。《義註》進一步指出，有雨時可使用傘具以保護袈裟；若在旅途中，可利用傘具防範野生動物與盜賊（！）。之所以反對無正當理由使用傘具，原因似乎在於古代將傘視為地位和炫耀的象徵。因此，《義註》進一步說，若傘具是以單一大片葉子製成，就像在斯里蘭卡有時會使用的那樣，則無論何種情況皆被允許，這或許是因為此類傘具不具備身分地位的意涵。\ `《波羅夷》二`_\ 的《義註》補充道，絕對不可使用帶有華麗裝飾的傘具。若裝飾位於傘柄上，則先將其刮除，或用線將整個傘柄纏繞包覆，使裝飾無法被看見，方可使用該傘。
+
 (未完待續)
