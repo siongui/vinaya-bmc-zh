@@ -280,4 +280,13 @@
 
      - 比丘被允許擁有傘具/遮陽物，並在寺院範圍內使用；然而，如同鞋履一般，靠近佛塔（stūpa）時，應將傘放低，以示恭敬。若有病，在寺院外亦被允許使用。根據《義註》，「\ *有病*\ 」在此涵蓋了發燒、情緒煩躁、視力不佳，或其他若不使用傘具便可能導致病情加重的情況。《義註》進一步指出，有雨時可使用傘具以保護袈裟；若在旅途中，可利用傘具防範野生動物與盜賊（！）。之所以反對無正當理由使用傘具，原因似乎在於古代將傘視為地位和炫耀的象徵。因此，《義註》進一步說，若傘具是以單一大片葉子製成，就像在斯里蘭卡有時會使用的那樣，則無論何種情況皆被允許，這或許是因為此類傘具不具備身分地位的意涵。\ `《波羅夷》二`_\ 的《義註》補充道，絕對不可使用帶有華麗裝飾的傘具。若裝飾位於傘柄上，則先將其刮除，或用線將整個傘柄纏繞包覆，使裝飾無法被看見，方可使用該傘。
 
+   * - The following personal requisites are also allowed: a mosquito net, a little water jar (as is still common in India; a small water kettle would also come under here), a broom, a fan, a palmyra-leaf fan (a fan with a handle), a torch, a lamp (flashlights would come under here), a mosquito whisk, and a staff (or a cane). There are two qualifications here: (1) The mosquito whisk cannot be made of yak-tail hairs (a whisk of this sort was considered a luxurious item) and instead should be made of bark fibers, khus-khus grass, or peacock feathers (why this last was not considered a luxury item is hard to tell). (2) Conflicting with the allowance for a staff at `Mv.V.6.2`_ is a prohibition at `Cv.V.24.1-3`_ against using a staff with a wicker loop (for carrying bundles) unless formally authorized by the Community to do so. The Commentary’s resolution of this conflict is that the prohibition applies only to staffs two meters long. Any staff shorter or longer than that, it says, requires no authorization.
+
+     - 以下個人必需品也被允許：蚊帳、盛水小罐（印度至今仍常見此類器物；小型水壺亦屬此類）、掃帚、扇子、棕櫚葉扇（具柄的扇子）、火把、燈具（手電筒亦屬此類）、驅蚊拂塵，以及手杖（或拐杖）。在此有兩項附帶限制條件：（1）驅蚊拂塵不得以犛牛尾毛製成（此類拂塵被視為奢侈品），而應改用樹皮纖維、香根草或孔雀羽毛製作（至於為何孔雀羽毛未被視為奢侈品，則難以考究）。（2）與\ `《大品》.五.6.2`_\ 允許手杖相衝突，\ `《小品》.五.24.1-3`_\ 禁止使用帶有柳條圈或藤條圈（用於攜帶捆紮物）的手杖，除非已獲得僧團的正式授權。針對此一矛盾，《義註》對此衝突的解決是，該禁令僅適用於長度為兩公尺的手杖。若手杖長度短於或長於此，《義註》説，則無需任何授權。
+
+.. _Mv.V.6.2: https://www.dhammatalks.org/vinaya/bmc/Section0042.html#Mv.V.6.2
+.. _Cv.V.24.1-3: https://www.dhammatalks.org/vinaya/bmc/Section0042.html#Cv.V.24.1
+.. _《大品》.五.6.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_005/#0252a06
+.. _《小品》.五.24.1-3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0176a08
+
 (未完待續)
