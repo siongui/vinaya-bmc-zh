@@ -284,6 +284,10 @@
 
      - 以下個人必需品也被允許：蚊帳、盛水小罐（印度至今仍常見此類器物；小型水壺亦屬此類）、掃帚、扇子、棕櫚葉扇（具柄的扇子）、火把、燈具（手電筒亦屬此類）、驅蚊拂塵，以及手杖（或拐杖）。在此有兩項附帶限制條件：（1）驅蚊拂塵不得以犛牛尾毛製成（此類拂塵被視為奢侈品），而應改用樹皮纖維、香根草或孔雀羽毛製作（至於為何孔雀羽毛未被視為奢侈品，則難以考究）。（2）與\ `《大品》.五.6.2`_\ 允許手杖相衝突，\ `《小品》.五.24.1-3`_\ 禁止使用帶有柳條圈或藤條圈（用於攜帶捆紮物）的手杖，除非已獲得僧團的正式授權。針對此一矛盾，《義註》對此衝突的解決是，該禁令僅適用於長度為兩公尺的手杖。若手杖長度短於或長於此，《義註》説，則無需任何授權。
 
+   * - When carrying a load, one is not allowed to use a carrying pole for the shoulder with loads at both ends (as is used by farmers and small vendors in Thailand). One is allowed a carrying pole with the weight at one end or a carrying pole for two bearers (with the load hanging from the middle of the pole). One is also allowed to carry a weight on the head, on the shoulders, on the hips, or slung from a strap (over the shoulder).
+
+     - 搬運負荷時，不允許使用兩端都掛著負荷的肩扛式桿子（如泰國農民和小販常用的）。允許使用一端掛負荷的桿子，或使用雙人背負式桿子（負荷懸掛在桿子中間）。還允許將負重頂在頭上、肩上、臀部，或用肩帶挎在肩上。
+
 .. _Mv.V.6.2: https://www.dhammatalks.org/vinaya/bmc/Section0042.html#Mv.V.6.2
 .. _Cv.V.24.1-3: https://www.dhammatalks.org/vinaya/bmc/Section0042.html#Cv.V.24.1
 .. _《大品》.五.6.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_005/#0252a06
