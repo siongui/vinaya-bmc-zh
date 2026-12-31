@@ -286,11 +286,24 @@
 
    * - When carrying a load, one is not allowed to use a carrying pole for the shoulder with loads at both ends (as is used by farmers and small vendors in Thailand). One is allowed a carrying pole with the weight at one end or a carrying pole for two bearers (with the load hanging from the middle of the pole). One is also allowed to carry a weight on the head, on the shoulders, on the hips, or slung from a strap (over the shoulder).
 
-     - 搬運負荷時，不允許使用兩端都掛著負荷的肩扛式桿子（如泰國農民和小販常用的）。允許使用一端掛負荷的桿子，或使用雙人背負式桿子（負荷懸掛在桿子中間）。還允許將負重頂在頭上、肩上、臀部，或用肩帶挎在肩上。
+     - 搬運負荷時，不允許使用兩端都掛著負荷的肩扛式桿子（如泰國農民和小販常用的）。允許使用一端掛負荷的桿子，或使用雙人背負式桿子（負荷懸掛在桿子中間）。還允許將負重頂在頭上、肩上、臀部，或用肩帶挎（在肩上）。
+
+   * - All metal goods except weapons are allowed, as are all wooden goods except a dais and a throne (see `Chapter 6`_), wooden alms bowls, and wooden shoes; all clay goods except a foot wiper and a potter’s hut. According to the Commentary, this last is a reference to the large baked earthenware hut mentioned in `Pr 2`_. Although metal goods are allowed, one is not allowed to make a hoard of them. An appropriate collection is one limited to items that one is actually using. `Cv.V.28.2`_ mentions a collection “to the extent of an ointment box, an ointment stick, and an instrument for removing dirt from the ears.” The Commentary to `Pr 2`_ insists that knives, scissors, and other similar tools be free of fancy decorations.
+
+     - 除武器外，所有金屬製品均被允許；除講台和寶座（見\ `第六章`_\ ）、木製缽和木鞋外，所有木製品也被允許；除擦腳物和陶工小屋外，所有黏土（陶器）製品也允許收藏。根據《義註》，陶工小屋指的是\ `《波羅夷》二`_\ 所提到的大型陶製小屋。雖然允許金屬製品，但不得囤積。合適的收藏應僅限於實際使用的物品。\ `《小品》.五.28.2`_ 提到，收藏的物品應「相當於一個藥膏盒、一根藥膏棒和一把耳垢清除器」。\ `《波羅夷》二`_\ 的《義註》強調，刀具、剪刀和其他類似工具不應有華麗的裝飾。
+
+   * - And finally, although the Buddha praised frugality and the practice of finding use in cast-off things, the incident of the bhikkhu using a skull for a bowl, mentioned above, inspired him to prohibit the practice of using cast-off things exclusively.
+
+     - 最後，雖然佛陀讚揚節儉和利用廢棄物的做法，但上述的比丘用頭骨做缽的事件，促使他禁止完全使用廢棄物的做法。
 
 .. _Mv.V.6.2: https://www.dhammatalks.org/vinaya/bmc/Section0042.html#Mv.V.6.2
 .. _Cv.V.24.1-3: https://www.dhammatalks.org/vinaya/bmc/Section0042.html#Cv.V.24.1
 .. _《大品》.五.6.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N03n0002_005/#0252a06
 .. _《小品》.五.24.1-3: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0176a08
+.. _Chapter 6: https://www.dhammatalks.org/vinaya/bmc/Section0045.html#BMC2chapter6
+.. _Cv.V.28.2: https://www.dhammatalks.org/vinaya/bmc/Section0041.html#Cv.V.28.2
+.. _第六章: https://www.dhammatalks.org/vinaya/bmc/Section0045.html#BMC2chapter6
+.. TODO FIXME: 第六章
+.. _《小品》.五.28.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0181a12
 
 (未完待續)
