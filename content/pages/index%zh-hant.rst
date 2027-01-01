@@ -1111,7 +1111,7 @@
      - `\　　　　雜項附屬物 <{filename}Section0042%zh-hant.rst#sigil_toc_id_77>`__
 
    * - `\　　　Rules <https://www.dhammatalks.org/vinaya/bmc/Section0042.html#sigil_toc_id_78>`__
-     - 　　　戒條
+     - `\　　　戒條 <{filename}Section0042%zh-hant.rst#sigil_toc_id_78>`__
 
    * - `\　　Food <https://www.dhammatalks.org/vinaya/bmc/Section0043.html>`__
      - 　　食物

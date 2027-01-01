@@ -306,4 +306,57 @@
 .. TODO FIXME: 第六章
 .. _《小品》.五.28.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0181a12
 
+.. _sigil_toc_id_78:
+
+.. raw:: html
+
+   <span id="sigil_toc_id_78"></span>
+
+.. list-table::
+   :class: table is-bordered is-striped is-narrow stack-th-td-on-mobile
+   :widths: auto
+
+   * - .. container:: is-size-3 has-text-weight-bold
+
+          Rules
+
+     - .. container:: is-size-3 has-text-weight-bold
+
+          戒條
+
+   * - .. container:: is-size-5 has-text-weight-bold
+
+          Bowls
+
+     - .. container:: is-size-5 has-text-weight-bold
+
+          缽
+
+   * - “A bowl made of/with gold should not be used. A bowl made of/with silver… gems… lapis lazuli… crystal… bronze… glass… tin… lead… copper should not be used. Whoever should use one: an offense of wrong doing. I allow two kinds of bowl: an iron bowl, a clay bowl.”
+
+       .. container:: is-italic has-text-right
+
+          —  Cv.V.9.1
+
+     - 「金製缽不可使用。銀缽……寶石缽……青金石缽……水晶缽……青銅缽……玻璃缽……錫缽……鉛缽……銅缽不可使用。凡使用者，《惡作》（《突吉羅》）罪。我允許兩種缽：鐵缽和陶缽。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.9.1`_
+
+   * - “One should not go for alms with a gourd… with a water pot. Whoever should do so: an offense of wrong doing.”
+
+       .. container:: is-italic has-text-right
+
+          —  Cv.V.10.1
+
+     - 「不應帶著葫蘆……或水壺去托缽。若這麼做者，《惡作》（《突吉羅》）罪。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.10.1`_
+
+.. _《小品》.五.9.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0152a10
+.. _《小品》.五.10.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0155a11
+
 (未完待續)
