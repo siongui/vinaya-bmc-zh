@@ -338,7 +338,7 @@
 
           —  Cv.V.9.1
 
-     - 「金製缽不可使用。銀缽……寶石缽……青金石缽……水晶缽……青銅缽……玻璃缽……錫缽……鉛缽……銅缽不可使用。凡使用者，《惡作》（《突吉羅》）罪。我允許兩種缽：鐵缽和陶缽。」
+     - 「金製缽不可使用。銀缽……寶石缽……青金石缽……水晶缽……青銅缽……玻璃缽……錫缽……鉛缽……銅缽不得使用。凡使用者，《惡作》（《突吉羅》）罪。我允許兩種缽：鐵缽和陶缽。」
 
        .. container:: is-italic has-text-right
 
@@ -350,13 +350,39 @@
 
           —  Cv.V.10.1
 
-     - 「不應帶著葫蘆……或水壺去托缽。若這麼做者，《惡作》（《突吉羅》）罪。」
+     - 「不得帶著葫蘆……或水壺去托缽。若這麼做者，《惡作》（《突吉羅》）罪。」
 
        .. container:: is-italic has-text-right
 
           —  `《小品》.五.10.1`_
 
+   * - “One should not use a skull as a bowl. Whoever should do so: an offense of wrong doing.”
+
+       .. container:: is-italic has-text-right
+
+          —  Cv.V.10.2
+
+     - 「不得將頭骨當作缽。若這麼做者，《惡作》（《突吉羅》）罪。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.10.2`_
+
+   * - “I allow a circular bowl rest”… “One should not use fancy circular bowl rests. Whoever should use one: an offense of wrong doing. I allow two kinds of circular bowl rests: made of tin, made of lead”… “I allow that they be planed (to fit tightly with the bowl)”… “I allow that dragon teeth be cut in them (to keep them from slipping)”… “Decorated circular bowl rests—full of little figures, made with ornamentations (§—missing in BD)—should not be used. Whoever should use one: an offense of wrong doing. I allow ordinary circular rests.”
+
+       .. container:: is-italic has-text-right
+
+          —  Cv.V.9.2
+
+     - 「我允許圓形缽托」…「不得使用華麗的圓形缽托。凡使用者：《惡作》（《突吉羅》）罪。我允許兩種圓形缽托：錫製，鉛製」…「我允許缽托被刨平（與缽緊密貼合）」…「我允許缽托上刻有龍牙（以防止滑動）」…「裝飾圓形缽托——佈滿小人物，用裝飾品製成（§——《戒律書》中缺失）——不得使用。凡使用者：《惡作》（《突吉羅》）罪。我允許普通的圓形托座。」
+
+       .. container:: is-italic has-text-right
+
+          —  `《小品》.五.9.2`_
+
 .. _《小品》.五.9.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0152a10
 .. _《小品》.五.10.1: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0155a11
+.. _《小品》.五.10.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0156a01
+.. _《小品》.五.9.2: https://siongui.github.io/yht-tipitaka/extra/tripitaka.cbeta.org/mobile/N04n0002_015/#0152a14
 
 (未完待續)
